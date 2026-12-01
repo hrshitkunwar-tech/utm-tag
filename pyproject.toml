@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "utm-tag"
+version = "0.1.0"
+description = "Add UTM parameters to links to your own site, and only those, idempotently."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+utm-tag = "utm_tag:main"
+
+[tool.setuptools]
+py-modules = ["utm_tag"]
