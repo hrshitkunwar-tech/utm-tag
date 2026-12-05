@@ -1,5 +1,7 @@
 # utm-tag
 
+[![tests](https://github.com/hrshitkunwar-tech/utm-tag/actions/workflows/test.yml/badge.svg)](https://github.com/hrshitkunwar-tech/utm-tag/actions/workflows/test.yml) [![secret scan](https://github.com/hrshitkunwar-tech/utm-tag/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/hrshitkunwar-tech/utm-tag/actions/workflows/secret-scan.yml) [![release](https://img.shields.io/github/v/release/hrshitkunwar-tech/utm-tag)](https://github.com/hrshitkunwar-tech/utm-tag/releases) [![licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE) [![python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)](pyproject.toml) [![dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)](pyproject.toml)
+
 Add UTM parameters to the links in a post, an email or a caption, but only
 the links that point at your own site.
 
